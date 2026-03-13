@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance Fraud Detection System</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>FraudDetect AI</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#problem">The Problem</a></li>
+                <li><a href="#scenarios">Scenarios</a></li>
+                <li><a href="#pipeline">How It Works</a></li>
+                <li><a href="#models">Models</a></li>
+                <li><a href="#demo">Live Demo</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Home / Hero Page -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-sphere sphere-1"></div>
+            <div class="gradient-sphere sphere-2"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge fade-in-up">AI-Powered Intelligence</div>
+                <h1 class="fade-in-up delay-1">Insurance Fraud Detection Using Machine Learning</h1>
+                <p class="tagline fade-in-up delay-2">Protect. Detect. Prevent — Powered by AI</p>
+                <div class="hero-actions fade-in-up delay-3">
+                    <a href="#demo" class="btn btn-primary">Explore the System</a>
+                    <a href="#problem" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in-up delay-4">
+                <div class="shield-container">
+                    <i class="fa-solid fa-shield-cat shield-icon main-shield"></i>
+                    <div class="data-nodes">
+                        <div class="node node-1"><i class="fa-solid fa-car-burst"></i></div>
+                        <div class="node node-2"><i class="fa-solid fa-file-medical"></i></div>
+                        <div class="node node-3"><i class="fa-solid fa-house-chimney-crack"></i></div>
+                        <div class="node node-4"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                    </div>
+                    <div class="radar-scan"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About the Problem -->
+    <section id="problem" class="section bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>The Growing Threat of Insurance Fraud</h2>
+                <p>Insurance fraud is a multi-billion dollar problem that affects both companies and honest policyholders through increased premiums.</p>
+            </div>
+            <div class="problem-stats grid-3">
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                    <h3>$80+ Billion</h3>
+                    <p>Estimated annual loss to insurance fraud in the US alone.</p>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>Far Below 10%</h3>
+                    <p>Detection rate using traditional manual review processes.</p>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon"><i class="fa-solid fa-users-slash"></i></div>
+                    <h3>$400-$700</h3>
+                    <p>Extra cost passed down to the average family per year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Scenarios / Use Cases -->
+    <section id="scenarios" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Fraud Detection Scenarios</h2>
+                <p>Our machine learning approach can be adapted to various insurance domains.</p>
+            </div>
+            <div class="scenarios-grid grid-3">
+                <div class="scenario-card reveal">
+                    <div class="card-image auto-bg">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Automobile Insurance</h3>
+                        <p>Analyzes vehicle damage reports, claim amounts, police reports, and customer claim history to identify suspicious patterns.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-blue"></i> Exaggerated repair costs</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Staged accidents</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Pre-existing damage claims</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="scenario-card reveal">
+                    <div class="card-image health-bg">
+                        <i class="fa-solid fa-suitcase-medical"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Health Insurance</h3>
+                        <p>Detects anomalies in billing codes, duplicate claims across different periods, and identifies unnecessary medical procedures.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-blue"></i> Upcoding procedures</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Phantom billing</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Duplicate claims</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="scenario-card reveal">
+                    <div class="card-image prop-bg">
+                        <i class="fa-solid fa-house-fire"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Property Insurance</h3>
+                        <p>Flags inflated property values, suspicious timing of claims, and false theft, fire, or natural disaster reports.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-blue"></i> Arson for profit</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Fabricated burglary</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Inflated inventory costs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. How It Works (ML Pipeline) -->
+    <section id="pipeline" class="section bg-navy text-white">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Machine Learning Pipeline</h2>
+                <p>How we transform raw claim data into actionable intelligence.</p>
+            </div>
+            
+            <div class="pipeline-container reveal">
+                <div class="pipeline-line"></div>
+                
+                <div class="pipeline-step">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-database"></i>
+                        <span class="step-number">1</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Data Collection & Understanding</h3>
+                        <p>Gathering historical claim records, policy details, customer demographics, and external data sources.</p>
+                    </div>
+                </div>
+                
+                <div class="pipeline-step">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-filter"></i>
+                        <span class="step-number">2</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Preprocessing & Feature Engineering</h3>
+                        <p>Handling missing values, encoding categorical variables, and creating new predictive features (e.g., claim frequency).</p>
+                    </div>
+                </div>
+                
+                <div class="pipeline-step">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span class="step-number">3</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Exploratory Data Analysis (EDA)</h3>
+                        <p>Visualizing correlations, understanding feature distributions, and identifying underlying patterns differentiating fraud.</p>
+                    </div>
+                </div>
+                
+                <div class="pipeline-step">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-brain"></i>
+                        <span class="step-number">4</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Model Building & Evaluation</h3>
+                        <p>Training advanced algorithms including Logistic Regression, Random Forest, and XGBoost.</p>
+                    </div>
+                </div>
+                
+                <div class="pipeline-step">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-bell-concierge"></i>
+                        <span class="step-number">5</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Fraud Prediction & Reporting</h3>
+                        <p>Deploying the model to infer on new claims in real-time, outputting probability scores and risk factors.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Models & Evaluation -->
+    <section id="models" class="section bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Model Performance & Evaluation</h2>
+                <p>Comparing different algorithms to find the most accurate fraud detection engine.</p>
+            </div>
+            
+            <div class="models-grid">
+                <div class="model-card reveal">
+                    <div class="model-header">
+                        <h3>Logistic Regression</h3>
+                        <span class="badge badge-outline">Baseline</span>
+                    </div>
+                    <div class="metrics">
+                        <div class="metric"><span class="label">Precision</span><span class="value">0.78</span></div>
+                        <div class="metric"><span class="label">Recall</span><span class="value">0.71</span></div>
+                        <div class="metric"><span class="label">F1-Score</span><span class="value">0.74</span></div>
+                    </div>
+                    <div class="conf-matrix">
+                        <p class="matrix-title">Confusion Matrix</p>
+                        <div class="matrix-grid">
+                            <div class="cell true-neg">TN: 850</div>
+                            <div class="cell false-pos">FP: 45</div>
+                            <div class="cell false-neg">FN: 29</div>
+                            <div class="cell true-pos">TP: 76</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="model-card reveal">
+                    <div class="model-header">
+                        <h3>Random Forest</h3>
+                        <span class="badge badge-outline">Ensemble</span>
+                    </div>
+                    <div class="metrics">
+                        <div class="metric"><span class="label">Accuracy</span><span class="value" id="rf-accuracy">0.88</span></div>
+                        <div class="metric"><span class="label">Precision</span><span class="value" id="rf-precision">0.89</span></div>
+                        <div class="metric"><span class="label">Recall</span><span class="value" id="rf-recall">0.84</span></div>
+                        <div class="metric"><span class="label">F1-Score</span><span class="value" id="rf-f1">0.86</span></div>
+                    </div>
+                    <div class="conf-matrix">
+                        <p class="matrix-title">Confusion Matrix</p>
+                        <div class="matrix-grid">
+                            <div class="cell true-neg">TN: 884</div>
+                            <div class="cell false-pos">FP: 11</div>
+                            <div class="cell false-neg">FN: 16</div>
+                            <div class="cell true-pos">TP: 89</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="model-card best-model reveal">
+                    <div class="model-header">
+                        <h3>XGBoost</h3>
+                        <span class="badge badge-gold"><i class="fa-solid fa-trophy"></i> Best Performer</span>
+                    </div>
+                    <div class="metrics">
+                        <div class="metric"><span class="label">Precision</span><span class="value highlight">0.94</span></div>
+                        <div class="metric"><span class="label">Recall</span><span class="value highlight">0.91</span></div>
+                        <div class="metric"><span class="label">F1-Score</span><span class="value highlight">0.92</span></div>
+                    </div>
+                    <div class="conf-matrix">
+                        <p class="matrix-title">Confusion Matrix</p>
+                        <div class="matrix-grid">
+                            <div class="cell true-neg best">TN: 890</div>
+                            <div class="cell false-pos best">FP: 5</div>
+                            <div class="cell false-neg best">FN: 9</div>
+                            <div class="cell true-pos best">TP: 96</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Results / Prediction Output -->
+    <section id="demo" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Real-time Prediction Engine</h2>
+                <p>Experience the model in action. See how the system evaluates claim parameters to output a risk assessment.</p>
+            </div>
+            
+            <div class="dashboard reveal">
+                <div class="dashboard-sidebar">
+                    <h3>Sample Claims</h3>
+                    <ul class="claim-list" id="claimList">
+                        <li class="claim-item active" data-id="1">
+                            <div class="claim-info">
+                                <strong>Claim #CLM-9284A</strong>
+                                <span>Auto Collision - $4,200</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </li>
+                        <li class="claim-item" data-id="2">
+                            <div class="claim-info">
+                                <strong>Claim #CLM-1153B</strong>
+                                <span>Property Fire - $85,000</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </li>
+                        <li class="claim-item" data-id="3">
+                            <div class="claim-info">
+                                <strong>Claim #CLM-7729C</strong>
+                                <span>Medical Procedure - $12,500</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </li>
+                    </ul>
+                    <button id="analyzeBtn" class="btn btn-primary btn-block mt-4">
+                        <i class="fa-solid fa-microchip"></i> Run AI Analysis
+                    </button>
+                </div>
+                
+                <div class="dashboard-main">
+                    <div class="claim-details" id="claimDetails">
+                        <div class="details-header">
+                            <div>
+                                <h3 id="displayClaimId">Claim #CLM-9284A Details</h3>
+                                <p class="text-sm text-gray" id="displayClaimType">Type: Auto Collision | Date: Oct 12, 2023</p>
+                            </div>
+                            <div class="status-badge pending" id="resultBadge">
+                                <i class="fa-solid fa-spinner fa-spin"></i> Awaiting Analysis
+                            </div>
+                        </div>
+                        
+                        <div class="parameters-grid">
+                            <div class="param-box">
+                                <span class="param-label">Claim Amount</span>
+                                <span class="param-value" id="paramAmount">$4,200</span>
+                            </div>
+                            <div class="param-box">
+                                <span class="param-label">Policy Age</span>
+                                <span class="param-value" id="paramAge">4.5 Years</span>
+                            </div>
+                            <div class="param-box">
+                                <span class="param-label">Past Claims</span>
+                                <span class="param-value" id="paramHistory">0</span>
+                            </div>
+                            <div class="param-box">
+                                <span class="param-label">Police Report</span>
+                                <span class="param-value" id="paramPolice">Yes</span>
+                            </div>
+                        </div>
+
+                        <div class="analysis-result hidden" id="analysisResult">
+                            <div class="confidence-meter">
+                                <div class="meter-header">
+                                    <span>Fraud Probability</span>
+                                    <span id="probScore" class="prob-score text-green">12%</span>
+                                </div>
+                                <div class="meter-bg">
+                                    <div class="meter-fill bg-green" id="probFill" style="width: 12%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="risk-factors">
+                                <h4>Key Factors Identified</h4>
+                                <ul id="factorsList">
+                                    <li><i class="fa-solid fa-check-circle text-green"></i> Claim amount consistent with damage type</li>
+                                    <li><i class="fa-solid fa-check-circle text-green"></i> Long-standing policy history</li>
+                                    <li><i class="fa-solid fa-check-circle text-green"></i> Police report verified</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>FraudDetect AI</span>
+                </div>
+                <p>Advanced machine learning solutions for the modern insurance industry.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#problem">The Problem</a></li>
+                    <li><a href="#pipeline">Pipeline</a></li>
+                    <li><a href="#models">Models</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Project Info</h4>
+                <p><i class="fa-solid fa-laptop-code"></i> Developed for ML Capstone</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Insurance Fraud Detection ML Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
